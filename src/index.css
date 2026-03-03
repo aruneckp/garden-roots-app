@@ -1,0 +1,3 @@
+/* Global reset — app styles are in src/styles/main.css */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
